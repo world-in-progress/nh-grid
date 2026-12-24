@@ -8,7 +8,7 @@
     },
     "devDependencies": {
         "typescript": "~5.6.2",
-        "vite": "^6.0.1",
+        "vite": "^6.4.6",
         "@types/dat.gui": "^0.7.13",
         "@types/mapbox-gl": "^3.4.1",
         "@types/proj4": "^2.5.5",
